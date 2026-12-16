@@ -23,7 +23,7 @@ observed:
   malware_family: Ursnif (banking trojan)
   actor: unattributed
   delivery: phishing (malicious XLS and HTA documents)
-  first_reported: 2022-12-22
+  first_reported: 2022-05-08
   sources:
     - title: "Ursnif Malware Banks on News Events for Phishing Attacks"
       publisher: Qualys
